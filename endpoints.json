@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://forecast-violin-because-periodically.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-26T04:45:00.824Z",
+  "apiUrl": "https://economic-anyone-unsubscribe-dealer.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-26T04:45:13.243Z",
   "endpoints": {
     "runner-3": {
-      "updatedAt": "2026-12-26T02:38:34.935Z",
+      "apiUrl": "https://economic-anyone-unsubscribe-dealer.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "apiUrl": "https://lap-alexandria-alike-computing.trycloudflare.com"
+      "updatedAt": "2026-12-26T04:45:13.243Z"
     },
     "runner-1": {
       "apiUrl": "https://forecast-violin-because-periodically.trycloudflare.com",
