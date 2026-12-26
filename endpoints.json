@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://bio-clothing-consistency-stranger.trycloudflare.com",
+  "apiUrl": "https://bathroom-supplements-anatomy-wal.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-26T11:23:50.576Z",
+  "updatedAt": "2026-12-26T14:25:20.261Z",
   "endpoints": {
-    "runner-1": {
-      "apiUrl": "https://step-tip-sharon-nyc.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-26T09:38:41.548Z"
-    },
     "runner-3": {
-      "apiUrl": "https://bio-clothing-consistency-stranger.trycloudflare.com",
+      "apiUrl": "https://bathroom-supplements-anatomy-wal.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-26T11:23:50.575Z"
+      "updatedAt": "2026-12-26T14:25:20.261Z"
     }
   }
 }
