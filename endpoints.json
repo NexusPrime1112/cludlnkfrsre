@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://aerial-anna-vip-memo.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-26T08:35:05.944Z",
+  "apiUrl": "https://step-tip-sharon-nyc.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-26T09:38:41.548Z",
   "endpoints": {
     "runner-1": {
-      "apiUrl": "https://gilbert-halo-comm-tours.trycloudflare.com",
+      "apiUrl": "https://step-tip-sharon-nyc.trycloudflare.com",
       "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-26T08:32:24.648Z"
+      "updatedAt": "2026-12-26T09:38:41.548Z"
     },
     "runner-3": {
       "apiUrl": "https://aerial-anna-vip-memo.trycloudflare.com",
