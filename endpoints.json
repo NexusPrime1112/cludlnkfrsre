@@ -1,7 +1,7 @@
 {
-  "apiUrl": "https://step-tip-sharon-nyc.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-26T09:38:41.548Z",
+  "apiUrl": "https://bio-clothing-consistency-stranger.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-26T11:23:50.576Z",
   "endpoints": {
     "runner-1": {
       "apiUrl": "https://step-tip-sharon-nyc.trycloudflare.com",
@@ -9,9 +9,9 @@
       "updatedAt": "2026-12-26T09:38:41.548Z"
     },
     "runner-3": {
-      "apiUrl": "https://aerial-anna-vip-memo.trycloudflare.com",
+      "apiUrl": "https://bio-clothing-consistency-stranger.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-26T08:35:05.944Z"
+      "updatedAt": "2026-12-26T11:23:50.575Z"
     }
   }
 }
