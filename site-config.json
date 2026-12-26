@@ -1,0 +1,110 @@
+{
+    "labels":  {
+                   "claimCodeBtn":  "Claim Code Points",
+                   "rewardsBtn":  "Rewards",
+                   "claimDailyBtn":  "Claim Daily Points"
+               },
+    "navTabs":  [
+                    {
+                        "label":  "Community",
+                        "id":  "communities",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "Teams",
+                        "id":  "teams",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "Hackathon Teams",
+                        "badge":  "Manage",
+                        "id":  "hackathon-teams",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "Hackathons \u0026 Wars",
+                        "badge":  "Live",
+                        "id":  "hackathons",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "Join Hackathon",
+                        "badge":  "Open",
+                        "id":  "join-hackathon",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "Earn \u0026 Opportunities",
+                        "id":  "opportunities",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "Profile \u0026 Points",
+                        "id":  "profile",
+                        "visible":  true
+                    },
+                    {
+                        "label":  "About",
+                        "id":  "about",
+                        "visible":  true
+                    }
+                ],
+    "heroHackathon":  {
+                          "id":  "networkathon-2026",
+                          "codePrefix":  "NET",
+                          "organizer":  "Baylight Community",
+                          "dates":  "Dec 20, 2026 – Jan 20, 2027",
+                          "statusBadge":  "LIVE NOW",
+                          "subtitle":  "Started by Baylight Community · Grow your community, claim daily points, build in teams, and unlock the Rewards Gateway.",
+                          "title":  "Networkathon 2026 — Global Edge \u0026 Community Sprint"
+                      },
+    "rewards":  [
+                    {
+                        "id":  "REW-01",
+                        "requirement":  "500+ pts",
+                        "costPoints":  500,
+                        "detail":  "1-month \u0026 3-month Claude Pro seats for top builders \u0026 contributors.",
+                        "category":  "AI Pro",
+                        "title":  "Claude Pro Subscription"
+                    },
+                    {
+                        "id":  "REW-02",
+                        "requirement":  "1,000+ pts",
+                        "costPoints":  1000,
+                        "detail":  "Direct cash payouts for top hackathon \u0026 Community War winners.",
+                        "category":  "Cash",
+                        "title":  "Cash Prize Pool"
+                    },
+                    {
+                        "id":  "REW-03",
+                        "requirement":  "100+ pts",
+                        "costPoints":  100,
+                        "detail":  "5 random active participants win ₹5,000 (5k) gift vouchers.",
+                        "category":  "Lucky Draw",
+                        "title":  "5 Lucky Winners — ₹5,000 Vouchers"
+                    },
+                    {
+                        "id":  "REW-04",
+                        "requirement":  "300+ pts",
+                        "costPoints":  300,
+                        "detail":  "Redeemable BigBasket grocery \u0026 essentials vouchers.",
+                        "category":  "Vouchers",
+                        "title":  "BigBasket Vouchers"
+                    },
+                    {
+                        "id":  "REW-05",
+                        "requirement":  "200+ pts",
+                        "costPoints":  200,
+                        "detail":  "Limited-edition Sentinel hoodies, desk mats, and sticker packs.",
+                        "category":  "Merch",
+                        "title":  "Sentinel Official Goodies"
+                    }
+                ],
+    "pointsConfig":  {
+                         "registeredReferralPoints":  100,
+                         "dailyCodePoints":  50,
+                         "streakEnabled":  true,
+                         "maxCodesPerDay":  1,
+                         "guestReferralPoints":  5
+                     }
+}
