@@ -4,11 +4,11 @@
   "adNetwork": "Adsterra",
   "adScriptUrl": "",
   "bannerAdUrl": "",
-  "nativeAdUrl": "",
-  "socialBarAdUrl": "",
-  "popunderAdUrl": "",
+  "nativeAdUrl": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bicea.org/21/8667b7f402c9ed7a80e9af9f2ed1564f\"></script> <div id=\"container-8667b7f402c9ed7a80e9af9f2ed1564f\"></div>",
+  "socialBarAdUrl": "<script data-cfasync=\"false\" src=\"https://bicea.org/14/727232b2f75eeca8055cc566e323f29e\"></script>",
+  "popunderAdUrl": "<script data-cfasync=\"false\" src=\"https://afders.org/1/4a655270742c77457e2627a0e3d72b72\"></script>",
   "verificationMeta": "",
   "assignedPartnerCode": "PRT-KINGKOLA123456789",
   "status": "LIVE",
-  "updatedAt": "2026-12-26T10:27:03.654Z"
+  "updatedAt": "2026-12-26T10:55:54.134Z"
 }
