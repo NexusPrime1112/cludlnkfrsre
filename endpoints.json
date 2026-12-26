@@ -1,17 +1,17 @@
 {
-  "apiUrl": "https://buck-invest-roulette-describing.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-26T21:36:40.094Z",
+  "apiUrl": "https://responsibility-pledge-inches-queue.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-26T23:23:57.029Z",
   "endpoints": {
-    "runner-3": {
-      "apiUrl": "https://aged-garden-contributed-seekers.trycloudflare.com",
-      "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-26T20:25:09.814Z"
-    },
     "runner-1": {
       "apiUrl": "https://buck-invest-roulette-describing.trycloudflare.com",
       "repo": "pocomon9/sentinel-runner-1",
       "updatedAt": "2026-12-26T21:36:40.094Z"
+    },
+    "runner-3": {
+      "apiUrl": "https://responsibility-pledge-inches-queue.trycloudflare.com",
+      "repo": "spyder-byte-pixel/sentinel-runner-3",
+      "updatedAt": "2026-12-26T23:23:57.029Z"
     }
   }
 }
