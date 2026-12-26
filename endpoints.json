@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://bathroom-supplements-anatomy-wal.trycloudflare.com",
+  "apiUrl": "https://cluster-rolled-tony-operation.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-26T14:25:20.261Z",
+  "updatedAt": "2026-12-26T17:24:36.041Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://bathroom-supplements-anatomy-wal.trycloudflare.com",
+      "apiUrl": "https://cluster-rolled-tony-operation.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-26T14:25:20.261Z"
+      "updatedAt": "2026-12-26T17:24:36.041Z"
     }
   }
 }
