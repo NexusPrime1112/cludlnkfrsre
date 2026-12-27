@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://milan-sharp-biological-discharge.trycloudflare.com",
+  "apiUrl": "https://lace-campaign-key-olympic.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-27T14:27:12.802Z",
+  "updatedAt": "2026-12-27T17:24:10.879Z",
   "endpoints": {
-    "runner-1": {
-      "apiUrl": "https://casey-bookstore-daniel-enquiries.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-27T12:56:40.530Z"
-    },
     "runner-3": {
-      "apiUrl": "https://milan-sharp-biological-discharge.trycloudflare.com",
+      "apiUrl": "https://lace-campaign-key-olympic.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-27T14:27:12.802Z"
+      "updatedAt": "2026-12-27T17:24:10.879Z"
     }
   }
 }
