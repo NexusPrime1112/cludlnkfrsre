@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://retrieved-headline-calm-marathon.trycloudflare.com",
+  "apiUrl": "https://induction-participating-oem-annie.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-27T08:36:28.789Z",
+  "updatedAt": "2026-12-27T11:30:49.546Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://retrieved-headline-calm-marathon.trycloudflare.com",
+      "apiUrl": "https://induction-participating-oem-annie.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-27T08:36:28.789Z"
+      "updatedAt": "2026-12-27T11:30:49.546Z"
     }
   }
 }
