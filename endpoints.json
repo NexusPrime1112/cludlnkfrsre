@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://receptors-trek-downtown-del.trycloudflare.com",
+  "apiUrl": "https://walls-symantec-outer-landscapes.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-27T20:25:24.244Z",
+  "updatedAt": "2026-12-27T23:24:36.163Z",
   "endpoints": {
-    "runner-1": {
-      "apiUrl": "https://reference-beer-elderly-stand.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-27T19:31:50.484Z"
-    },
     "runner-3": {
-      "apiUrl": "https://receptors-trek-downtown-del.trycloudflare.com",
+      "apiUrl": "https://walls-symantec-outer-landscapes.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-27T20:25:24.244Z"
+      "updatedAt": "2026-12-27T23:24:36.162Z"
     }
   }
 }
