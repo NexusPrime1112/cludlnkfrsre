@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://lace-campaign-key-olympic.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-27T17:24:10.879Z",
+  "apiUrl": "https://reference-beer-elderly-stand.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-27T19:31:50.484Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://lace-campaign-key-olympic.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2026-12-27T17:24:10.879Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://reference-beer-elderly-stand.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2026-12-27T19:31:50.484Z"
     }
   }
 }
