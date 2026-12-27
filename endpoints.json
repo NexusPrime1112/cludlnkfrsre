@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://clothes-upgrades-note-prompt.trycloudflare.com",
+  "apiUrl": "https://retrieved-headline-calm-marathon.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-27T05:36:52.890Z",
+  "updatedAt": "2026-12-27T08:36:28.789Z",
   "endpoints": {
-    "runner-1": {
-      "apiUrl": "https://knowledgestorm-celtic-statute-album.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-27T05:13:30.193Z"
-    },
     "runner-3": {
-      "apiUrl": "https://clothes-upgrades-note-prompt.trycloudflare.com",
+      "apiUrl": "https://retrieved-headline-calm-marathon.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-27T05:36:52.890Z"
+      "updatedAt": "2026-12-27T08:36:28.789Z"
     }
   }
 }
