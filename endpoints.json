@@ -1,17 +1,17 @@
 {
-  "apiUrl": "https://casey-bookstore-daniel-enquiries.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-27T12:56:40.530Z",
+  "apiUrl": "https://milan-sharp-biological-discharge.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-27T14:27:12.802Z",
   "endpoints": {
-    "runner-3": {
-      "apiUrl": "https://induction-participating-oem-annie.trycloudflare.com",
-      "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-27T11:30:49.546Z"
-    },
     "runner-1": {
       "apiUrl": "https://casey-bookstore-daniel-enquiries.trycloudflare.com",
       "repo": "pocomon9/sentinel-runner-1",
       "updatedAt": "2026-12-27T12:56:40.530Z"
+    },
+    "runner-3": {
+      "apiUrl": "https://milan-sharp-biological-discharge.trycloudflare.com",
+      "repo": "spyder-byte-pixel/sentinel-runner-3",
+      "updatedAt": "2026-12-27T14:27:12.802Z"
     }
   }
 }
