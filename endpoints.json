@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://funky-battery-quoted-doc.trycloudflare.com",
+  "apiUrl": "https://resolutions-feature-spice-demonstrate.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-28T15:59:29.514Z",
+  "updatedAt": "2026-12-28T19:19:55.165Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://funky-battery-quoted-doc.trycloudflare.com",
+      "apiUrl": "https://resolutions-feature-spice-demonstrate.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-28T15:59:29.514Z"
+      "updatedAt": "2026-12-28T19:19:55.165Z"
     }
   }
 }
