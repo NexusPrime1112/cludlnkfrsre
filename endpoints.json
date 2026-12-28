@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://bracelet-taxation-must-railroad.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-28T02:45:17.328Z",
+  "apiUrl": "https://remind-alexander-atmosphere-conflict.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-28T05:33:40.448Z",
   "endpoints": {
     "runner-1": {
-      "apiUrl": "https://priority-diesel-scheme-gene.trycloudflare.com",
+      "apiUrl": "https://remind-alexander-atmosphere-conflict.trycloudflare.com",
       "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-28T00:50:52.315Z"
-    },
-    "runner-3": {
-      "apiUrl": "https://bracelet-taxation-must-railroad.trycloudflare.com",
-      "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-28T02:45:17.328Z"
+      "updatedAt": "2026-12-28T05:33:40.448Z"
     }
   }
 }
