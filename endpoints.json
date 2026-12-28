@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://sound-sean-booking-copyrighted.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-28T10:54:46.673Z",
+  "apiUrl": "https://conceptual-mens-spine-moments.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-28T11:04:13.174Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://sound-sean-booking-copyrighted.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2026-12-28T10:54:46.672Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://conceptual-mens-spine-moments.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2026-12-28T11:04:13.174Z"
     }
   }
 }
