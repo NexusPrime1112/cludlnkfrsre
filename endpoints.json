@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://remind-alexander-atmosphere-conflict.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-28T05:33:40.448Z",
+  "apiUrl": "https://oops-table-singer-mind.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-28T05:33:43.974Z",
   "endpoints": {
     "runner-1": {
       "apiUrl": "https://remind-alexander-atmosphere-conflict.trycloudflare.com",
       "repo": "pocomon9/sentinel-runner-1",
       "updatedAt": "2026-12-28T05:33:40.448Z"
+    },
+    "runner-3": {
+      "apiUrl": "https://oops-table-singer-mind.trycloudflare.com",
+      "repo": "spyder-byte-pixel/sentinel-runner-3",
+      "updatedAt": "2026-12-28T05:33:43.974Z"
     }
   }
 }
