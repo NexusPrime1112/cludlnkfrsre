@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://dense-cleaning-stage-building.trycloudflare.com",
+  "apiUrl": "https://funky-battery-quoted-doc.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-28T12:38:41.635Z",
+  "updatedAt": "2026-12-28T15:59:29.514Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://dense-cleaning-stage-building.trycloudflare.com",
+      "apiUrl": "https://funky-battery-quoted-doc.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-28T12:38:41.635Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://conceptual-mens-spine-moments.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-28T11:04:13.174Z"
+      "updatedAt": "2026-12-28T15:59:29.514Z"
     }
   }
 }
