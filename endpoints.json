@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://threshold-functioning-empire-winston.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-28T22:14:44.151Z",
+  "apiUrl": "https://appraisal-donation-urban-repair.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-28T22:40:37.840Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://resolutions-feature-spice-demonstrate.trycloudflare.com",
+      "apiUrl": "https://appraisal-donation-urban-repair.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-28T19:19:55.165Z"
+      "updatedAt": "2026-12-28T22:40:37.839Z"
     },
     "runner-1": {
       "apiUrl": "https://threshold-functioning-empire-winston.trycloudflare.com",
