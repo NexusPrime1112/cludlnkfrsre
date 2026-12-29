@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://father-spouse-copyright-were.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-29T15:23:53.555Z",
+  "apiUrl": "https://featured-fallen-exams-lung.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-29T17:02:38.835Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://father-spouse-copyright-were.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2026-12-29T15:23:53.555Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://featured-fallen-exams-lung.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2026-12-29T17:02:38.835Z"
     }
   }
 }
