@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://medieval-describes-handles-villas.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-29T22:04:49.956Z",
+  "apiUrl": "https://gis-slot-shot-dragon.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-29T23:20:32.611Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://medieval-describes-handles-villas.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2026-12-29T22:04:49.955Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://gis-slot-shot-dragon.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2026-12-29T23:20:32.611Z"
     }
   }
 }
