@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://critical-girls-eau-closing.trycloudflare.com",
+  "apiUrl": "https://medieval-describes-handles-villas.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-29T18:44:23.281Z",
+  "updatedAt": "2026-12-29T22:04:49.956Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://critical-girls-eau-closing.trycloudflare.com",
+      "apiUrl": "https://medieval-describes-handles-villas.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-29T18:44:23.280Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://featured-fallen-exams-lung.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-29T17:02:38.835Z"
+      "updatedAt": "2026-12-29T22:04:49.955Z"
     }
   }
 }
