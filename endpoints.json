@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://featured-fallen-exams-lung.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-29T17:02:38.835Z",
+  "apiUrl": "https://critical-girls-eau-closing.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-29T18:44:23.281Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://father-spouse-copyright-were.trycloudflare.com",
+      "apiUrl": "https://critical-girls-eau-closing.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-29T15:23:53.555Z"
+      "updatedAt": "2026-12-29T18:44:23.280Z"
     },
     "runner-1": {
       "apiUrl": "https://featured-fallen-exams-lung.trycloudflare.com",
