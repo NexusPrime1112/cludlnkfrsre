@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://honolulu-automatic-potter-appendix.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-29T06:44:08.501Z",
+  "apiUrl": "https://utah-ahead-xhtml-cable.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-29T08:42:13.149Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://rotary-since-telescope-attract.trycloudflare.com",
+      "apiUrl": "https://utah-ahead-xhtml-cable.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-29T05:21:42.285Z"
+      "updatedAt": "2026-12-29T08:42:13.149Z"
     },
     "runner-1": {
       "apiUrl": "https://honolulu-automatic-potter-appendix.trycloudflare.com",
