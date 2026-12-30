@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://adopt-enter-idea-horses.trycloudflare.com",
+  "apiUrl": "https://emerging-nashville-method-tuner.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-30T14:47:38.676Z",
+  "updatedAt": "2026-12-30T18:08:05.602Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://adopt-enter-idea-horses.trycloudflare.com",
+      "apiUrl": "https://emerging-nashville-method-tuner.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-30T14:47:38.676Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://authentication-drainage-attitude-rays.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-30T13:57:09.960Z"
+      "updatedAt": "2026-12-30T18:08:05.602Z"
     }
   }
 }
