@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://photograph-playback-imperial-mention.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-30T05:48:10.925Z",
+  "apiUrl": "https://noble-month-mono-posters.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-30T08:06:09.771Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://info-subsidiaries-forever-usb.trycloudflare.com",
+      "apiUrl": "https://noble-month-mono-posters.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-30T04:45:42.442Z"
+      "updatedAt": "2026-12-30T08:06:09.771Z"
     },
     "runner-1": {
       "apiUrl": "https://photograph-playback-imperial-mention.trycloudflare.com",
