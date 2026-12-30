@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://authentication-drainage-attitude-rays.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-30T13:57:09.961Z",
+  "apiUrl": "https://adopt-enter-idea-horses.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-30T14:47:38.676Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://vip-birth-jail-receive.trycloudflare.com",
+      "apiUrl": "https://adopt-enter-idea-horses.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-30T11:26:49.449Z"
+      "updatedAt": "2026-12-30T14:47:38.676Z"
     },
     "runner-1": {
       "apiUrl": "https://authentication-drainage-attitude-rays.trycloudflare.com",
