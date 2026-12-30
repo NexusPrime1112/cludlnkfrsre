@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://recovered-rss-prison-tab.trycloudflare.com",
+  "apiUrl": "https://info-subsidiaries-forever-usb.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-30T01:25:16.022Z",
+  "updatedAt": "2026-12-30T04:45:42.443Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://recovered-rss-prison-tab.trycloudflare.com",
+      "apiUrl": "https://info-subsidiaries-forever-usb.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-30T01:25:16.022Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://gis-slot-shot-dragon.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-29T23:20:32.611Z"
+      "updatedAt": "2026-12-30T04:45:42.442Z"
     }
   }
 }
