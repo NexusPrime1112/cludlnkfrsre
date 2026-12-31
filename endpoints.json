@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://origins-weblogs-scholarships-dating.trycloudflare.com",
+  "apiUrl": "https://advert-journalism-fort-contacting.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-30T21:28:30.280Z",
+  "updatedAt": "2026-12-31T00:49:01.549Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://origins-weblogs-scholarships-dating.trycloudflare.com",
+      "apiUrl": "https://advert-journalism-fort-contacting.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-30T21:28:30.280Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://sparc-elected-associated-peripheral.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-30T21:09:53.571Z"
+      "updatedAt": "2026-12-31T00:49:01.549Z"
     }
   }
 }
