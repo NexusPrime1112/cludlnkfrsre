@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://advert-journalism-fort-contacting.trycloudflare.com",
+  "apiUrl": "https://onto-physicians-myself-reaching.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-31T00:49:01.549Z",
+  "updatedAt": "2026-12-31T04:09:26.202Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://advert-journalism-fort-contacting.trycloudflare.com",
+      "apiUrl": "https://onto-physicians-myself-reaching.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-31T00:49:01.549Z"
+      "updatedAt": "2026-12-31T04:09:26.202Z"
     }
   }
 }
