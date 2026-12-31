@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://bacterial-addressing-joan-lloyd.trycloudflare.com",
+  "apiUrl": "https://theorem-jurisdiction-distinguished-jump.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-31T10:50:23.654Z",
+  "updatedAt": "2026-12-31T14:10:51.891Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://bacterial-addressing-joan-lloyd.trycloudflare.com",
+      "apiUrl": "https://theorem-jurisdiction-distinguished-jump.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-31T10:50:23.654Z"
+      "updatedAt": "2026-12-31T14:10:51.891Z"
     }
   }
 }
