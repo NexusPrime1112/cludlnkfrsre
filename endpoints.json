@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://terms-tamil-shot-reservoir.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-31T20:51:42.512Z",
+  "apiUrl": "https://moore-conference-december-mods.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2026-12-31T21:16:33.964Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://terms-tamil-shot-reservoir.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2026-12-31T20:51:42.512Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://moore-conference-december-mods.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2026-12-31T21:16:33.964Z"
     }
   }
 }
