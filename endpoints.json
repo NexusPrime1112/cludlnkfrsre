@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://dvd-queries-authentication-diagnosis.trycloudflare.com",
+  "apiUrl": "https://terms-tamil-shot-reservoir.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-31T17:31:20.676Z",
+  "updatedAt": "2026-12-31T20:51:42.512Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://dvd-queries-authentication-diagnosis.trycloudflare.com",
+      "apiUrl": "https://terms-tamil-shot-reservoir.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-31T17:31:20.676Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://modular-mortgage-forums-crowd.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-31T14:12:30.803Z"
+      "updatedAt": "2026-12-31T20:51:42.512Z"
     }
   }
 }
