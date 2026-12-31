@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://prostores-removable-completely-burke.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2026-12-31T05:50:19.247Z",
+  "apiUrl": "https://website-rush-agent-ancient.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2026-12-31T07:29:55.169Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://onto-physicians-myself-reaching.trycloudflare.com",
+      "apiUrl": "https://website-rush-agent-ancient.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-31T04:09:26.202Z"
+      "updatedAt": "2026-12-31T07:29:55.169Z"
     },
     "runner-1": {
       "apiUrl": "https://prostores-removable-completely-burke.trycloudflare.com",
