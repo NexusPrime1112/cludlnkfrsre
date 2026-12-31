@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://website-rush-agent-ancient.trycloudflare.com",
+  "apiUrl": "https://bacterial-addressing-joan-lloyd.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2026-12-31T07:29:55.169Z",
+  "updatedAt": "2026-12-31T10:50:23.654Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://website-rush-agent-ancient.trycloudflare.com",
+      "apiUrl": "https://bacterial-addressing-joan-lloyd.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2026-12-31T07:29:55.169Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://prostores-removable-completely-burke.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2026-12-31T05:50:19.247Z"
+      "updatedAt": "2026-12-31T10:50:23.654Z"
     }
   }
 }
