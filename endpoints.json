@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://sheets-emissions-leasing-mission.trycloudflare.com",
+  "apiUrl": "https://sporting-minister-triple-delight.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-01T13:33:45.770Z",
+  "updatedAt": "2027-01-01T16:54:21.816Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://sheets-emissions-leasing-mission.trycloudflare.com",
+      "apiUrl": "https://sporting-minister-triple-delight.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-01T13:33:45.770Z"
+      "updatedAt": "2027-01-01T16:54:21.816Z"
     }
   }
 }
