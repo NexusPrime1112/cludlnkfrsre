@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://classifieds-gras-lil-really.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2027-01-01T23:26:47.408Z",
+  "apiUrl": "https://consultation-journalist-smallest-jeremy.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2027-01-01T23:35:08.074Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://teachers-thought-drainage-wayne.trycloudflare.com",
+      "apiUrl": "https://consultation-journalist-smallest-jeremy.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-01T20:14:44.346Z"
+      "updatedAt": "2027-01-01T23:35:08.074Z"
     },
     "runner-1": {
       "apiUrl": "https://classifieds-gras-lil-really.trycloudflare.com",
