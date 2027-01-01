@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://sporting-minister-triple-delight.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-01T16:54:21.816Z",
+  "apiUrl": "https://labs-monitored-amend-supplemental.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2027-01-01T17:14:53.583Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://sporting-minister-triple-delight.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2027-01-01T16:54:21.816Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://labs-monitored-amend-supplemental.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2027-01-01T17:14:53.583Z"
     }
   }
 }
