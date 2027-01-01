@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://appointment-touched-print-auditor.trycloudflare.com",
+  "apiUrl": "https://images-deck-grown-setting.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-01T06:53:01.359Z",
+  "updatedAt": "2027-01-01T10:13:21.842Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://appointment-touched-print-auditor.trycloudflare.com",
+      "apiUrl": "https://images-deck-grown-setting.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-01T06:53:01.358Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://usa-systems-payments-delicious.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2027-01-01T06:12:53.973Z"
+      "updatedAt": "2027-01-01T10:13:21.842Z"
     }
   }
 }
