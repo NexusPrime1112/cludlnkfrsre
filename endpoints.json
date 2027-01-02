@@ -1,12 +1,17 @@
 {
-  "apiUrl": "https://sub-continent-dietary-homes.trycloudflare.com",
-  "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-02T19:37:17.190Z",
+  "apiUrl": "https://trinity-might-attorney-visits.trycloudflare.com",
+  "runner": "pocomon9/sentinel-runner-1",
+  "updatedAt": "2027-01-02T19:55:45.996Z",
   "endpoints": {
     "runner-3": {
       "apiUrl": "https://sub-continent-dietary-homes.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
       "updatedAt": "2027-01-02T19:37:17.190Z"
+    },
+    "runner-1": {
+      "apiUrl": "https://trinity-might-attorney-visits.trycloudflare.com",
+      "repo": "pocomon9/sentinel-runner-1",
+      "updatedAt": "2027-01-02T19:55:45.996Z"
     }
   }
 }
