@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://terrain-produce-spec-backed.trycloudflare.com",
-  "runner": "pocomon9/sentinel-runner-1",
-  "updatedAt": "2027-01-02T13:23:08.791Z",
+  "apiUrl": "https://deal-decrease-korean-prefers.trycloudflare.com",
+  "runner": "spyder-byte-pixel/sentinel-runner-3",
+  "updatedAt": "2027-01-02T16:16:55.920Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://hospital-injured-lecture-secretary.trycloudflare.com",
+      "apiUrl": "https://deal-decrease-korean-prefers.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-02T12:56:32.039Z"
+      "updatedAt": "2027-01-02T16:16:55.920Z"
     },
     "runner-1": {
       "apiUrl": "https://terrain-produce-spec-backed.trycloudflare.com",
