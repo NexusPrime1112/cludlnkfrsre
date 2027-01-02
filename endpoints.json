@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://deal-decrease-korean-prefers.trycloudflare.com",
+  "apiUrl": "https://sub-continent-dietary-homes.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-02T16:16:55.920Z",
+  "updatedAt": "2027-01-02T19:37:17.190Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://deal-decrease-korean-prefers.trycloudflare.com",
+      "apiUrl": "https://sub-continent-dietary-homes.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-02T16:16:55.920Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://terrain-produce-spec-backed.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2027-01-02T13:23:08.791Z"
+      "updatedAt": "2027-01-02T19:37:17.190Z"
     }
   }
 }
