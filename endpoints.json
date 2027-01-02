@@ -1,17 +1,12 @@
 {
-  "apiUrl": "https://printers-campaigns-treasures-beneath.trycloudflare.com",
+  "apiUrl": "https://construction-worlds-saw-females.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-02T02:55:30.399Z",
+  "updatedAt": "2027-01-02T06:15:51.747Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://printers-campaigns-treasures-beneath.trycloudflare.com",
+      "apiUrl": "https://construction-worlds-saw-females.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-02T02:55:30.399Z"
-    },
-    "runner-1": {
-      "apiUrl": "https://classifieds-gras-lil-really.trycloudflare.com",
-      "repo": "pocomon9/sentinel-runner-1",
-      "updatedAt": "2027-01-01T23:26:47.408Z"
+      "updatedAt": "2027-01-02T06:15:51.747Z"
     }
   }
 }
