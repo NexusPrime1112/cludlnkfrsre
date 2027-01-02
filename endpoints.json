@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://consultation-journalist-smallest-jeremy.trycloudflare.com",
+  "apiUrl": "https://printers-campaigns-treasures-beneath.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-01T23:35:08.074Z",
+  "updatedAt": "2027-01-02T02:55:30.399Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://consultation-journalist-smallest-jeremy.trycloudflare.com",
+      "apiUrl": "https://printers-campaigns-treasures-beneath.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-01T23:35:08.074Z"
+      "updatedAt": "2027-01-02T02:55:30.399Z"
     },
     "runner-1": {
       "apiUrl": "https://classifieds-gras-lil-really.trycloudflare.com",
