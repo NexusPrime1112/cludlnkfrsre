@@ -1,12 +1,12 @@
 {
-  "apiUrl": "https://std-fellow-suggestion-spread.trycloudflare.com",
+  "apiUrl": "https://hospital-injured-lecture-secretary.trycloudflare.com",
   "runner": "spyder-byte-pixel/sentinel-runner-3",
-  "updatedAt": "2027-01-02T09:36:11.076Z",
+  "updatedAt": "2027-01-02T12:56:32.039Z",
   "endpoints": {
     "runner-3": {
-      "apiUrl": "https://std-fellow-suggestion-spread.trycloudflare.com",
+      "apiUrl": "https://hospital-injured-lecture-secretary.trycloudflare.com",
       "repo": "spyder-byte-pixel/sentinel-runner-3",
-      "updatedAt": "2027-01-02T09:36:11.076Z"
+      "updatedAt": "2027-01-02T12:56:32.039Z"
     }
   }
 }
